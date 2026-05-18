@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+    <vType id="carType"
+           vClass="passenger"
+           accel="2.6"
+           decel="4.5"
+           sigma="0.5"
+           length="5.0"
+           maxSpeed="16.67"
+           color="0.6,0.6,0.6"/>
+
+    <vType id="evType"
+           vClass="emergency"
+           guiShape="emergency"
+           accel="3.0"
+           decel="6.0"
+           sigma="0.1"
+           length="5.0"
+           maxSpeed="29.0"
+           speedFactor="1.8"
+           color="1,0,0"
+           lcStrategic="1.0"
+           lcCooperative="1.0"
+           lcSpeedGain="2.0"
+           lcKeepRight="0.0">
+        <param key="has.bluelight.device" value="true"/>
+    </vType>
+
+    <route id="mainRoute" edges="A0C0 C0B0"/>
+    <route id="crossRoute" edges="D0C0 C0E0"/>
+
+    <flow id="bgFlow"
+          type="carType"
+          route="mainRoute"
+          begin="0"
+          end="300"
+          vehsPerHour="1200"
+          departLane="0"
+          departSpeed="max"/>
+
+    <flow id="crossFlow"
+          type="carType"
+          route="crossRoute"
+          begin="0"
+          end="300"
+          vehsPerHour="800"
+          departLane="0"
+          departSpeed="max"/>
+
+    <vehicle id="EV_0"
+             type="evType"
+             route="mainRoute"
+             depart="100"
+             departLane="0"
+             departSpeed="max"/>
+</routes>

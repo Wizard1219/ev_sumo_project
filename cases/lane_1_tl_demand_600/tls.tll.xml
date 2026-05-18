@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tlLogics>
+    <!--
+        连接顺序由 netconvert 决定，需要先生成 net.xml 再确认 state 字符串。
+        这里用 netconvert 自动生成的 TL 逻辑，不手写 state，
+        只控制 programID 和相位时长，在 net.xml 生成后可按需修改。
+    -->
+    <tlLogic id="C0" type="static" programID="custom" offset="0">
+        <!-- 主路（A0C0→C0B0）绿灯 30s -->
+        <phase duration="30" state="Gr"/>
+        <phase duration="5"  state="yr"/>
+        <!-- 横路（D0C0→C0E0）绿灯 30s -->
+        <phase duration="30" state="rG"/>
+        <phase duration="5"  state="ry"/>
+    </tlLogic>
+</tlLogics>

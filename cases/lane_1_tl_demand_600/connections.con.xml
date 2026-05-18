@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<connections>
+    <!-- 主路直行：西→东 -->
+    <connection from="A0C0" to="C0B0" fromLane="0" toLane="0"/>
+    <!-- 横路直行：北→南 -->
+    <connection from="D0C0" to="C0E0" fromLane="0" toLane="0"/>
+</connections>

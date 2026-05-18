@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edges>
+    <!-- 主路（东西方向），每向 2 车道 -->
+    <edge id="A0C0" from="A0" to="C0" numLanes="2" speed="16.67" priority="-1"/>
+    <edge id="C0A0" from="C0" to="A0" numLanes="2" speed="16.67" priority="-1"/>
+    <edge id="C0B0" from="C0" to="B0" numLanes="2" speed="16.67" priority="-1"/>
+    <edge id="B0C0" from="B0" to="C0" numLanes="2" speed="16.67" priority="-1"/>
+    <!-- 横路（南北方向），每向 2 车道 -->
+    <edge id="D0C0" from="D0" to="C0" numLanes="2" speed="16.67" priority="-1"/>
+    <edge id="C0D0" from="C0" to="D0" numLanes="2" speed="16.67" priority="-1"/>
+    <edge id="C0E0" from="C0" to="E0" numLanes="2" speed="16.67" priority="-1"/>
+    <edge id="E0C0" from="E0" to="C0" numLanes="2" speed="16.67" priority="-1"/>
+</edges>
